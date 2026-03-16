@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">Port<span>folio</span>.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting hidden-element">Hi, my name is</p>
+            <h1 class="name hidden-element">Nayan Godhwani.</h1>
+            <h2 class="title hidden-element">I'm a Software Development Engineer.</h2>
+            <p class="description hidden-element">I am a Graduate student in Computer Science at the University of Southern California with a solid background as a software programmer, particularly in the retail, healthcare, and Fintech industries.</p>
+            <a href="#experience" class="cta-button hidden-element">View My Work</a>
+        </div>
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-heading hidden-element">About Me</h2>
+        <div class="about-content">
+            <div class="about-text hidden-element">
+                <p>Hello! I am a Graduate student in Computer Science at the University of Southern California with a solid background as a software programmer, particularly in the retail, healthcare, and Fintech industries.</p>
+                <p>I have a strong passion for learning new technologies and problem-solving. As a naturally curious thinker and collaborative team player, I enjoy adapting to new challenges. I possess a strong engineering skill set, with a good understanding of data structures, algorithms, object-oriented programming, and software engineering practices.</p>
+                <p>Here are a few technologies I've been working with recently:</p>
+                <ul class="skills-list">
+                    <li>Java</li>
+                    <li>C / C++</li>
+                    <li>Python</li>
+                    <li>Spring Boot</li>
+                    <li>SQL</li>
+                    <li>Django</li>
+                    <li>FastAPI</li>
+                    <li>CrewAI</li>
+                    <li>Langchain</li>
+                    <li>Pytorch</li>
+                    <li>Machine Learning</li>
+                    <li>Operating Systems</li>
+                </ul>
+            </div>
+            <div class="about-visual hidden-element">
+                <div class="glass-card profile-card">
+                    <div class="profile-placeholder">
+                        <!-- Using object-position top and scale to zoom in on the face -->
+                        <img src="nayan.png" alt="Nayan Godhwani" class="profile-img" style="width: 100%; height: 100%; object-fit: cover; object-position: top; transform: scale(1.3); transform-origin: top center; border-radius: 8px;">
+                    </div>
+                    <div class="profile-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <h2 class="section-heading hidden-element">Experience</h2>
+        <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item left hidden-element">
+                <div class="timeline-dot"></div>
+                <div class="glass-card experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-role">AI Security Intern</h3>
+                        <div class="experience-company">Finexus</div>
+                        <div class="experience-date">Feb 2026 - April 2026</div>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Spearheaded 3 dockerized services with FastAPI, to enable financial institutions securely integrate LLM capabilities maintaining compliance and data security requirements.</li>
+                        <li>Deployed a secret rotation framework using GCP Cloud SQL and Pub/Sub to automate rotation of 10+ secrets, reducing manual credential management by 88%.</li>
+                        <li>Integrated 3 microservices with Skyflow Vault to tokenize 20+ PII fields before AI model inference, preventing exposure of sensitive customer information.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item right hidden-element">
+                <div class="timeline-dot"></div>
+                <div class="glass-card experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-role">Software Engineer Intern</h3>
+                        <div class="experience-company">USC Alzheimer's Therapeutic Research Institute</div>
+                        <div class="experience-date">Feb 2025 - May 2026</div>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Enhanced EDC system for Alzheimer’s clinical trials built on Django ORM and ReactJS to monitor 18K trial participants.</li>
+                        <li>Engineered a scalable REST API to serve 2K+ users globally with 7K+ ZIP downloads, using proxy design pattern to cache generated files, cutting median response time by 42%.</li>
+                        <li>Redacted PHI across 100K+ clinical-trial records to ensure HIPAA compliance and protect sensitive patient data using automated field-level masking logic.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="timeline-item left hidden-element">
+                <div class="timeline-dot"></div>
+                <div class="glass-card experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-role">AI Intern</h3>
+                        <div class="experience-company">Lumina View</div>
+                        <div class="experience-date">Jun 2025 - Aug 2025</div>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Fine-tuned a local LLaMA model on RecipeNLG (2.3M+ recipes) using HuggingFace and Pytorch, deployed with CrewAI agents to generate personalized recipes based on user preferences.</li>
+                        <li>Implemented RAG-based retrieval with ChromaDB vector embeddings and NVIDIA NeMo guardrails to maintain safe and accurate responses.</li>
+                        <li>Executed 50 CrewAI evaluation tests to report an F1 score of 0.85.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Item 4 -->
+            <div class="timeline-item right hidden-element">
+                <div class="timeline-dot"></div>
+                <div class="glass-card experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-role">Software Engineer</h3>
+                        <div class="experience-company">Hashedin By Deloitte</div>
+                        <div class="experience-date">Aug 2022 - Jun 2024</div>
+                    </div>
+                    
+                    <!-- Tabs Navigation -->
+                    <div class="project-tabs">
+                        <button class="tab-btn active" data-target="deloitte-proj-1">NextGen POS</button>
+                        <button class="tab-btn" data-target="deloitte-proj-2">Data Migration</button>
+                        <button class="tab-btn" data-target="deloitte-proj-3">Mental Health App</button>
+                    </div>
+                    
+                    <!-- Tab Contents -->
+                    <div class="tab-content-container">
+                        <!-- Project 1 -->
+                        <div id="deloitte-proj-1" class="tab-panel active">
+                            <ul class="experience-details">
+                                <li>Collaborated as a backend developer, for a retail industry, to automate checkout process, enabling 10M+ customers to use self-checkout kiosks for purchase.</li>
+                                <li>Implemented an event-driven, MQTT based, architecture for asynchronous communication across 3 devices with Spring Boot, processing 1M+ transactions/day with 99.9% uptime.</li>
+                                <li>Designed a ThreadPoolExecutor task scheduler to automate 10-second polling of customer deposits.</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Project 2 -->
+                        <div id="deloitte-proj-2" class="tab-panel">
+                            <ul class="experience-details">
+                                <li>Designed a scalable ETL pipeline to process over 5+ GB of data daily, migrating data from Teradata to Snowflake.</li>
+                                <li>Leveraged a SQL stored procedure to create 105 target tables in Snowflake and deployed 11 permission-based views.</li>
+                                <li>Received Spot Award for implementing an AWS Lambda function in Python to merge and sort 5 GB data.</li>
+                                <li>Validated migration of 1M+ rows across Teradata and Snowflake, ensuring 95% consistency.</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Project 3 -->
+                        <div id="deloitte-proj-3" class="tab-panel">
+                            <ul class="experience-details">
+                                <li>Spearheaded as a full stack developer for a mental health mobile application that facilitates 500 users in identifying illnesses and connecting with therapists.</li>
+                                <li>Led the development of backend REST APIs, using Android (Java), for user management, achieving 20% latency reduction through caching.</li>
+                                <li>Collaborated with UI designer to enhance 8 mobile screens, contributing to 25% increase in active users.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Item 5 -->
+            <div class="timeline-item left hidden-element">
+                <div class="timeline-dot"></div>
+                <div class="glass-card experience-card">
+                    <div class="experience-header">
+                        <h3 class="experience-role">Software Engineer Intern</h3>
+                        <div class="experience-company">Ernst & Young LLP</div>
+                        <div class="experience-date">Feb 2022 - Jun 2022</div>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Streamlined employee leave data integration in Dynamics 365 F&O with X++, enabling seamless import/export of 10,000+ records.</li>
+                        <li>Deployed and tested solution to production F&O dashboard.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-heading hidden-element">Some Things I've Built</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card hidden-element">
+                <div class="project-content">
+                    <div class="project-type">Featured Project</div>
+                    <h3 class="project-title">Forensic Sketch Generation</h3>
+                    <p class="project-description">An AI-powered multimodal deep learning system that automates the creation of suspect sketches from text descriptions to assist criminal investigations. Built using a fine-tuned Stable Diffusion model equipped with LoRA on the FaceCaption dataset (15M+ images), reducing sketch generation time by 99% and achieving an FID score of 119.70 on a 10K evaluation subset.</p>
+                    <ul class="project-tech">
+                        <li>Stable Diffusion</li>
+                        <li>LoRA</li>
+                        <li>Deep Learning</li>
+                        <li>Computer Vision</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/KarthikPendela/Multimodal-Deep-Learning-for-Generating-Forensic-Facial-Sketches" aria-label="GitHub Link" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card glass-card hidden-element">
+                <div class="project-content">
+                    <div class="project-type">Featured Project</div>
+                    <h3 class="project-title">Visual and Textual Summary Generator</h3>
+                    <p class="project-description">A deep learning application that processes video lectures to generate a visual summary using keyframes alongside an abstractive textual summary. Developed using OpenCV for image and audio extraction at intervals, and spaCy alongside a T5 transformer model to synthesize extractive speech segments into comprehensive abstractive summaries.</p>
+                    <ul class="project-tech">
+                        <li>Python</li>
+                        <li>OpenCV</li>
+                        <li>NLP (spaCy)</li>
+                        <li>T5 Transformer</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/nikhil-likhar/Visual-and-Texual-Summary-Generator-from-Video" aria-label="GitHub Link" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card hidden-element">
+                <div class="project-content">
+                    <div class="project-type">Academic Project</div>
+                    <h3 class="project-title">Weenix Operating System</h3>
+                    <p class="project-description">Developed Unix OS kernel components from scratch focusing on foundational architecture like process management, thread scheduling, and synchronization. Implemented a robust modular virtual file system (VFS) to optimize extensible file operations and device I/O, and built a virtual memory subsystem complete with page fault handling, copy-on-write functionality, and support for mmap(), read(), and write() system calls.</p>
+                    <ul class="project-tech">
+                        <li>C++</li>
+                        <li>Operating Systems</li>
+                        <li>Kernel Development</li>
+                        <li>Memory Management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card glass-card hidden-element">
+                <div class="project-content">
+                    <div class="project-type">System Programming Project</div>
+                    <h3 class="project-title">Network Packet Simulator</h3>
+                    <p class="project-description">Devised a multithreaded network packet transmission simulator using pthreads, condition variables, and synchronization primitives. Coordinated 4 concurrent threads handling packet arrival, token generation, and two parallel servers to simulate comprehensive real-world scheduling behaviors.</p>
+                    <ul class="project-tech">
+                        <li>C</li>
+                        <li>pthreads</li>
+                        <li>Multithreading</li>
+                        <li>Synchronization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="glass-card contact-card hidden-element">
+            <h2 class="section-heading">Get In Touch</h2>
+            <p>I am actively looking for Software Engineering (SWE) and AI/Machine Learning roles! Whether you have an opportunity, a question, or just want to say hi, my inbox is always open.</p>
+            <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> <a href="mailto:godhwaninayan12@gmail.com" style="color: var(--text);">godhwaninayan12@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+12138294701" style="color: var(--text);">+1 (213) 829-4701</a></p>
+            <div style="margin-top: 1.5rem;">
+                <a href="mailto:godhwaninayan12@gmail.com" class="cta-button">Say Hello</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Designed & Built by Nayan Godhwani</p>
+            <div class="footer-links">
+                <a href="https://github.com/nayangodhwani" aria-label="GitHub" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                <a href="mailto:godhwaninayan12@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                <a href="https://www.linkedin.com/in/nayangodhwani/" aria-label="LinkedIn" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
